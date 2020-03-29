@@ -36,3 +36,13 @@ Tag
 Experience
 - Guid VolunteerId
 - int TagId
+
+LinkedVolunteers
+- Guid VolunteerId
+- Guid InstitutionId
+
+Message
+- Guid SenderId
+- Guid SubjectId
+- enum Type
+- string<markdown>
