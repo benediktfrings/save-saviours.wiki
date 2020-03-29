@@ -1,0 +1,38 @@
+User
+- Id
+- Roles
+  - Admin
+  - Volunteer
+  - Institution
+
+- Email
+- (PasswordHash)
+- RegisteredAt
+- ValidatedAt
+
+
+Volunteer : User
+- Guid UserId
+- string Name
+- bool IsActive
+- string<5-digits> ZipCode
+- string<+491234567890> PrimaryPhoneNumber
+- string<+491234567890> SecondaryPhoneNumber
+- string<markdown> Bio
+- string[] Tags
+
+Institution : User
+- Guid UserId
+- string Name
+- string ContactName
+- string<+491234567890> PrimaryPhoneNumber
+- string<+491234567890> SecondaryPhoneNumber
+- bool? Vetted
+
+Tag
+- int Id
+- string Name
+
+Experience
+- Guid VolunteerId
+- int TagId
