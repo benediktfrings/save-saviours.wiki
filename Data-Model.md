@@ -26,6 +26,7 @@ Institution : User
 - Guid UserId
 - string Name
 - string ContactName
+- string<5-digits> ZipCode
 - string<+491234567890> PrimaryPhoneNumber
 - string<+491234567890> SecondaryPhoneNumber
 - bool? Vetted
