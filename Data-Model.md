@@ -20,6 +20,7 @@ Volunteer : User
 - string<+491234567890> SecondaryPhoneNumber
 - string<markdown> Bio
 - string[] Tags
+- Institution[] Institutions
 
 Institution : User
 - Guid UserId
@@ -28,6 +29,7 @@ Institution : User
 - string<+491234567890> PrimaryPhoneNumber
 - string<+491234567890> SecondaryPhoneNumber
 - bool? Vetted
+- Volunteer[] Volunteers
 
 Tag
 - int Id
